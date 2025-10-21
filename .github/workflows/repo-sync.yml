@@ -4,6 +4,10 @@ on:
   schedule: 
   - cron: "*/15 * * * *" # every 15 minutes. set to whatever interval you like
 
+permissions:
+  contents: write
+  pull-requests: write
+
 jobs:
   repo-sync:
     name: Repo Sync
